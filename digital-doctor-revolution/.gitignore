@@ -1,0 +1,12 @@
+# Create .gitignore in root directory
+echo "node_modules/
+.env
+.env.local
+.env.development
+.env.production
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+build/
+*.log" > .gitignore
